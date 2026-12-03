@@ -1,11 +1,11 @@
-<svg xmlns='http://www.w3.org/2000/svg' width='874' height='298' viewBox='0 0 874 298' role='img' aria-label='297 day contribution streak, 7084 contributions all time' font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<svg xmlns='http://www.w3.org/2000/svg' width='874' height='298' viewBox='0 0 874 298' role='img' aria-label='298 day contribution streak, 7129 contributions all time' font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
 <style>text{font-variant-numeric:tabular-nums;font-feature-settings:'tnum' 1}</style>
-<text x='26' y='72' font-size='46' font-weight='650' fill='#b3701e' letter-spacing='-1.4'>297</text>
+<text x='26' y='72' font-size='46' font-weight='650' fill='#b3701e' letter-spacing='-1.4'>298</text>
 <text x='118' y='72' font-size='15' font-weight='550' fill='#1f2328'>day streak</text>
 <text x='118' y='91' font-size='12' fill='#59636e'>Feb 9 → today · your longest, still running</text>
-<text x='848' y='56' text-anchor='end' font-size='19' font-weight='600' fill='#1f2328'>7,084</text>
+<text x='848' y='56' text-anchor='end' font-size='19' font-weight='600' fill='#1f2328'>7,129</text>
 <text x='848' y='73' text-anchor='end' font-size='11.5' fill='#59636e'>contributions</text>
-<text x='698' y='56' text-anchor='end' font-size='19' font-weight='600' fill='#1f2328'>384</text>
+<text x='698' y='56' text-anchor='end' font-size='19' font-weight='600' fill='#1f2328'>385</text>
 <text x='698' y='73' text-anchor='end' font-size='11.5' fill='#59636e'>active days</text>
 <line x1='26' y1='100' x2='848' y2='100' stroke='#d8dee4' stroke-width='1'/>
 <text x='71' y='130' font-size='10.5' fill='#8c959f'>Dec</text>
@@ -389,9 +389,10 @@
 <rect x='821' y='230' width='12' height='12' rx='2.5' fill='#a86a1d'><title>2026-11-28: 109</title></rect>
 <rect x='836' y='140' width='12' height='12' rx='2.5' fill='#a86a1d'><title>2026-11-29: 126</title></rect>
 <rect x='836' y='155' width='12' height='12' rx='2.5' fill='#a86a1d'><title>2026-11-30: 77</title></rect>
-<rect x='836' y='170' width='12' height='12' rx='2.5' fill='#a86a1d'><title>2026-12-01: 131</title></rect>
-<rect x='836' y='185' width='12' height='12' rx='2.5' fill='#f6d49a'><title>2026-12-02: 1</title></rect>
-<text x='26' y='272' font-size='10.5' fill='#8c959f'>updated Dec 2, 2026</text>
+<rect x='836' y='170' width='12' height='12' rx='2.5' fill='#a86a1d'><title>2026-12-01: 145</title></rect>
+<rect x='836' y='185' width='12' height='12' rx='2.5' fill='#a86a1d'><title>2026-12-02: 31</title></rect>
+<rect x='836' y='200' width='12' height='12' rx='2.5' fill='#f6d49a'><title>2026-12-03: 1</title></rect>
+<text x='26' y='272' font-size='10.5' fill='#8c959f'>updated Dec 3, 2026</text>
 <text x='728' y='272' text-anchor='end' font-size='10.5' fill='#8c959f'>Less</text>
 <rect x='734' y='263' width='12' height='12' rx='2.5' fill='#eceef1'/>
 <rect x='751' y='263' width='12' height='12' rx='2.5' fill='#f6d49a'/>
