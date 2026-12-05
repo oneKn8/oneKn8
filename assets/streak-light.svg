@@ -1,11 +1,11 @@
-<svg xmlns='http://www.w3.org/2000/svg' width='874' height='298' viewBox='0 0 874 298' role='img' aria-label='299 day contribution streak, 7170 contributions all time' font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<svg xmlns='http://www.w3.org/2000/svg' width='874' height='298' viewBox='0 0 874 298' role='img' aria-label='300 day contribution streak, 7310 contributions all time' font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
 <style>text{font-variant-numeric:tabular-nums;font-feature-settings:'tnum' 1}</style>
-<text x='26' y='72' font-size='46' font-weight='650' fill='#b3701e' letter-spacing='-1.4'>299</text>
+<text x='26' y='72' font-size='46' font-weight='650' fill='#b3701e' letter-spacing='-1.4'>300</text>
 <text x='118' y='72' font-size='15' font-weight='550' fill='#1f2328'>day streak</text>
 <text x='118' y='91' font-size='12' fill='#59636e'>Feb 9 → today · your longest, still running</text>
-<text x='848' y='56' text-anchor='end' font-size='19' font-weight='600' fill='#1f2328'>7,170</text>
+<text x='848' y='56' text-anchor='end' font-size='19' font-weight='600' fill='#1f2328'>7,310</text>
 <text x='848' y='73' text-anchor='end' font-size='11.5' fill='#59636e'>contributions</text>
-<text x='698' y='56' text-anchor='end' font-size='19' font-weight='600' fill='#1f2328'>386</text>
+<text x='698' y='56' text-anchor='end' font-size='19' font-weight='600' fill='#1f2328'>387</text>
 <text x='698' y='73' text-anchor='end' font-size='11.5' fill='#59636e'>active days</text>
 <line x1='26' y1='100' x2='848' y2='100' stroke='#d8dee4' stroke-width='1'/>
 <text x='71' y='130' font-size='10.5' fill='#8c959f'>Dec</text>
@@ -47,7 +47,7 @@
 <rect x='101' y='140' width='12' height='12' rx='2.5' fill='#eceef1'><title>2025-12-21: 0</title></rect>
 <rect x='101' y='155' width='12' height='12' rx='2.5' fill='#eceef1'><title>2025-12-22: 0</title></rect>
 <rect x='101' y='170' width='12' height='12' rx='2.5' fill='#efb96f'><title>2025-12-23: 8</title></rect>
-<rect x='101' y='185' width='12' height='12' rx='2.5' fill='#a86a1d'><title>2025-12-24: 24</title></rect>
+<rect x='101' y='185' width='12' height='12' rx='2.5' fill='#e09433'><title>2025-12-24: 24</title></rect>
 <rect x='101' y='200' width='12' height='12' rx='2.5' fill='#eceef1'><title>2025-12-25: 0</title></rect>
 <rect x='101' y='215' width='12' height='12' rx='2.5' fill='#eceef1'><title>2025-12-26: 0</title></rect>
 <rect x='101' y='230' width='12' height='12' rx='2.5' fill='#eceef1'><title>2025-12-27: 0</title></rect>
@@ -160,7 +160,7 @@
 <rect x='341' y='155' width='12' height='12' rx='2.5' fill='#e09433'><title>2026-04-13: 21</title></rect>
 <rect x='341' y='170' width='12' height='12' rx='2.5' fill='#e09433'><title>2026-04-14: 14</title></rect>
 <rect x='341' y='185' width='12' height='12' rx='2.5' fill='#e09433'><title>2026-04-15: 15</title></rect>
-<rect x='341' y='200' width='12' height='12' rx='2.5' fill='#a86a1d'><title>2026-04-16: 24</title></rect>
+<rect x='341' y='200' width='12' height='12' rx='2.5' fill='#e09433'><title>2026-04-16: 24</title></rect>
 <rect x='341' y='215' width='12' height='12' rx='2.5' fill='#e09433'><title>2026-04-17: 12</title></rect>
 <rect x='341' y='230' width='12' height='12' rx='2.5' fill='#a86a1d'><title>2026-04-18: 26</title></rect>
 <rect x='356' y='140' width='12' height='12' rx='2.5' fill='#a86a1d'><title>2026-04-19: 33</title></rect>
@@ -211,7 +211,7 @@
 <rect x='446' y='185' width='12' height='12' rx='2.5' fill='#a86a1d'><title>2026-06-03: 43</title></rect>
 <rect x='446' y='200' width='12' height='12' rx='2.5' fill='#a86a1d'><title>2026-06-04: 49</title></rect>
 <rect x='446' y='215' width='12' height='12' rx='2.5' fill='#efb96f'><title>2026-06-05: 7</title></rect>
-<rect x='446' y='230' width='12' height='12' rx='2.5' fill='#a86a1d'><title>2026-06-06: 24</title></rect>
+<rect x='446' y='230' width='12' height='12' rx='2.5' fill='#e09433'><title>2026-06-06: 24</title></rect>
 <rect x='461' y='140' width='12' height='12' rx='2.5' fill='#f6d49a'><title>2026-06-07: 4</title></rect>
 <rect x='461' y='155' width='12' height='12' rx='2.5' fill='#a86a1d'><title>2026-06-08: 25</title></rect>
 <rect x='461' y='170' width='12' height='12' rx='2.5' fill='#efb96f'><title>2026-06-09: 10</title></rect>
@@ -365,7 +365,7 @@
 <rect x='776' y='185' width='12' height='12' rx='2.5' fill='#f6d49a'><title>2026-11-04: 3</title></rect>
 <rect x='776' y='200' width='12' height='12' rx='2.5' fill='#e09433'><title>2026-11-05: 12</title></rect>
 <rect x='776' y='215' width='12' height='12' rx='2.5' fill='#efb96f'><title>2026-11-06: 7</title></rect>
-<rect x='776' y='230' width='12' height='12' rx='2.5' fill='#a86a1d'><title>2026-11-07: 24</title></rect>
+<rect x='776' y='230' width='12' height='12' rx='2.5' fill='#e09433'><title>2026-11-07: 24</title></rect>
 <rect x='791' y='140' width='12' height='12' rx='2.5' fill='#f6d49a'><title>2026-11-08: 3</title></rect>
 <rect x='791' y='155' width='12' height='12' rx='2.5' fill='#efb96f'><title>2026-11-09: 10</title></rect>
 <rect x='791' y='170' width='12' height='12' rx='2.5' fill='#f6d49a'><title>2026-11-10: 4</title></rect>
@@ -392,8 +392,9 @@
 <rect x='836' y='170' width='12' height='12' rx='2.5' fill='#a86a1d'><title>2026-12-01: 145</title></rect>
 <rect x='836' y='185' width='12' height='12' rx='2.5' fill='#a86a1d'><title>2026-12-02: 32</title></rect>
 <rect x='836' y='200' width='12' height='12' rx='2.5' fill='#e09433'><title>2026-12-03: 15</title></rect>
-<rect x='836' y='215' width='12' height='12' rx='2.5' fill='#a86a1d'><title>2026-12-04: 26</title></rect>
-<text x='26' y='272' font-size='10.5' fill='#8c959f'>updated Dec 4, 2026</text>
+<rect x='836' y='215' width='12' height='12' rx='2.5' fill='#a86a1d'><title>2026-12-04: 51</title></rect>
+<rect x='836' y='230' width='12' height='12' rx='2.5' fill='#a86a1d'><title>2026-12-05: 115</title></rect>
+<text x='26' y='272' font-size='10.5' fill='#8c959f'>updated Dec 5, 2026</text>
 <text x='728' y='272' text-anchor='end' font-size='10.5' fill='#8c959f'>Less</text>
 <rect x='734' y='263' width='12' height='12' rx='2.5' fill='#eceef1'/>
 <rect x='751' y='263' width='12' height='12' rx='2.5' fill='#f6d49a'/>
